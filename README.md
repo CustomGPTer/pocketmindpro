@@ -12,6 +12,41 @@
 
 Pocketmind Pro is a private AI assistant that runs entirely on your phone. It answers from your own PDFs and Word files with the page it used, reads photos, talks hands-free and remembers what you ask it to, while a PIN or password encrypts everything it keeps.
 
+### Your documents
+
+- **Projects:** Keep the documents, chats and instructions for a job together.
+- **Answers with sources:** Replies from documents show the file and page they used, so you can check them.
+- **Many file types:** PDF, Word, PowerPoint, Excel, text, Markdown, CSV and web pages, up to 60 MB each.
+- **Share from any app:** Share a PDF, photo or text to Pocketmind Pro and ask about it straight away.
+
+### Beyond text
+
+- **Photo understanding:** Ask about a photo from your gallery or camera with a photo-capable model.
+- **Talk mode:** Speak, pause and hear the answer read aloud, hands-free and offline.
+- **Built-in tools:** Sums, percentages, units and dates are worked out exactly, so numbers come out right.
+- **Memory:** Facts you choose to keep, used in every chat. Off until you switch it on.
+
+### Vault-strength privacy
+
+- **PIN or password lock:** Becomes the key that encrypts your chats, projects and documents.
+- **Fingerprint shortcut:** Unlock with a fingerprint once your PIN or password is set.
+- **Growing waits:** After five wrong attempts each wrong try means a longer wait.
+- **Encrypted backups:** One passphrase-protected file with chats, projects, documents, memory and settings.
+
+### Faster and tidier
+
+- **Smart model picker:** The best model for your phone's memory, with a speed estimate for each.
+- **Faster engine:** Uses the AI instructions in modern phone processors for quicker replies.
+- **Heat and charging guards:** Pauses replies when the phone gets hot; big downloads wait for the charger.
+- **Clean up:** See what uses space and tick exactly what to remove or keep.
+
+### Organised
+
+- **Download queue:** Line up several models; they download one after another.
+- **Ready-made assistants:** Email writer, proofreader, summariser, translator, planner and more.
+- **Pin, search and export:** Pin chats, search every message and save a chat as PDF, text or Markdown.
+- **Widget and quick tile:** Start a chat or talk mode from your home screen or quick settings.
+
 ## Download the Pocketmind Pro APK
 
 - **Official download:** [torusapps.com/pocketmindpro](https://torusapps.com/pocketmindpro/), with the app's screens, release notes and privacy X-ray.
